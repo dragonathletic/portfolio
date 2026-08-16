@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<header>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="images/dargon pfp.jpg.jpeg" alt="Athletic Dragon Logo">
+            <span>ATHLETIC DRAGON</span>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="sketches.html">Sketches</a></li>
+            <li><a href="artwork.html">Artwork</a></li>
+            <li><a href="clientreview.html">Client Reviews</a></li>
+        </ul>
+
+    </nav>
+</header>
+<!-- <a href="#" class="btn-nav">
+
+Commission Me
+
+</a> -->
+
+</nav>
+
+</header>
+<!-- <section class="hero" id="home">
+
+<div class="hero-content">
+
+
+<h1>
+
+Sketches
+
+
+</h1>
+
+<p>
+<h3>My Sketchbook</h3>
+
+
+
+Every finished illustration begins with a simple sketch.<br> Explore my collection of concepts, anatomy studies, rough ideas, and creative work in progress.
+
+</p> -->
+
+<section class="gallery-section">
+<!-- 
+    <h1 class="title">Sketch Gallery</h1> -->
+
+    <div class="gallery">
+
+        <div class="item">
+            <img src="images/dargon pfp.jpg.jpeg">
+        </div>
+
+        <div class="item">
+            <img src="images/daregon bg.jpg.jpeg" alt="">
+        </div>
+
+        <div class="item">
+            <img src="images/female drgon on chair.jpg.jpeg" alt="">
+        </div>
+
+        <div class="item">
+            <img src="images/dargon and female with bg.jpg.jpeg" alt="">
+        </div>
+
+        <div class="item">
+            <img src="images/dargon fly.jpg.jpeg" alt="">
+        </div>
+
+       
+
+    </div>
+
+</section>
+
+<!-- Lightbox -->
+
+<div class="lightbox" id="lightbox">
+
+    <span class="close">&times;</span>
+
+    <img id="lightbox-img">
+
+</div>
+
+<script>
+    const images = document.querySelectorAll(".gallery img");
+
+const lightbox = document.getElementById("lightbox");
+
+const lightboxImg = document.getElementById("lightbox-img");
+
+const closeBtn = document.querySelector(".close");
+
+images.forEach(image=>{
+
+    image.addEventListener("click",()=>{
+
+        lightbox.classList.add("active");
+
+        lightboxImg.src=image.src;
+
+    });
+
+});
+
+closeBtn.addEventListener("click",()=>{
+
+    lightbox.classList.remove("active");
+
+});
+
+lightbox.addEventListener("click",(e)=>{
+
+    if(e.target!==lightboxImg){
+
+        lightbox.classList.remove("active");
+
+    }
+
+});
+
+document.addEventListener("keydown",(e)=>{
+
+    if(e.key==="Escape"){
+
+        lightbox.classList.remove("active");
+
+    }
+
+});
+</script>
+
+
+</body>
+</html>
